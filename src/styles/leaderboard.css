@@ -1,0 +1,157 @@
+.leaderboard-header h1 {
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.leaderboard-header p {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* RANK BANNER */
+.rank-banner {
+  background: linear-gradient(135deg, #6d5dfc, #9f4dfc);
+  color: white;
+  padding: 25px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.rank-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.rank-badge {
+  background: white;
+  color: #6d5dfc;
+  padding: 6px 12px;
+  border-radius: 14px;
+  margin-left: 10px;
+}
+
+.rank-right span {
+  margin-left: 15px;
+  font-size: 14px;
+}
+
+.xp-pill {
+  background: orange;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* FILTERS */
+.leaderboard-filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.leaderboard-filters button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+}
+
+.leaderboard-filters .active {
+  background: #6d5dfc;
+  color: white;
+  border: none;
+}
+
+/* TOP 3 */
+.top-three {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.top-card {
+  background: white;
+  width: 220px;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.top-card.first {
+  transform: translateY(-15px);
+}
+
+.circle {
+  width: 60px;
+  height: 60px;
+  background: #6d5dfc;
+  color: white;
+  border-radius: 50%;
+  margin: 10px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.medal {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.gold { background: gold; }
+.silver { background: silver; }
+.bronze { background: #cd7f32; }
+
+.level {
+  display: block;
+  margin-top: 8px;
+  color: #6b7280;
+}
+
+.xp {
+  margin-top: 10px;
+  display: inline-block;
+  background: orange;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: white;
+  font-weight: 600;
+}
+
+/* RANKINGS */
+.rankings {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.rank-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px;
+  border-bottom

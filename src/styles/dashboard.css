@@ -1,0 +1,272 @@
+/* ===== LAYOUT ===== */
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f6f8fc;
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 30px;
+}
+
+/* ===== WELCOME BANNER ===== */
+.welcome-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #6d5dfc, #c850c0);
+  color: white;
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+}
+
+.welcome-banner h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.welcome-banner p {
+  opacity: 0.9;
+  margin-top: 6px;
+}
+
+.level-box {
+  text-align: right;
+}
+
+.level-box span {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.badge {
+  background: rgba(255,255,255,0.2);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  display: inline-block;
+}
+
+.xp {
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+/* ===== STATS ===== */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-box {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.stat-box h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.stat-box p {
+  color: #666;
+  margin-top: 6px;
+}
+
+/* ===== CONTENT GRID ===== */
+.dashboard-content {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr;
+  gap: 25px;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  margin-bottom: 25px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.view-all {
+  color: #6d5dfc;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* ===== COURSES ===== */
+.course-card {
+  display: flex;
+  gap: 15px;
+  padding: 14px;
+  border-radius: 14px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.course-card:hover {
+  background: #f3f4ff;
+}
+
+.course-card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.course-info h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.progress-bar {
+  background: #e5e7eb;
+  height: 8px;
+  border-radius: 10px;
+  margin: 8px 0;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(90deg, #6d5dfc, #c850c0);
+}
+
+/* ===== RECOMMENDED ===== */
+.recommend-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.recommend-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.recommend-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.recommend-card h4 {
+  margin: 12px;
+}
+
+.recommend-card p {
+  margin: 0 12px;
+  color: #666;
+  font-size: 14px;
+}
+
+.recommend-card span {
+  display: block;
+  margin: 10px 12px 15px;
+  font-size: 13px;
+  color: #444;
+}
+
+/* ===== RIGHT WIDGETS ===== */
+.right-column .widget {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+}
+
+.goal-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 8px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px auto;
+  text-align: center;
+}
+
+.deadline-item {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.tag {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 10px;
+  margin-right: 6px;
+}
+
+.today { background: #ffe5e5; color: #d00000; }
+.tomorrow { background: #e5f0ff; color: #0057d9; }
+.later { background: #f0e5ff; color: #6d5dfc; }
+
+.leader-row {
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.leader-row.highlight {
+  font-weight: bold;
+  color: #6d5dfc;
+}
+/* ===== DASHBOARD GRID FIX ===== */
+.dashboard-content {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===== COURSE FIX ===== */
+.course-info {
+  flex: 1;
+}
+
+.course-info small {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+/* ===== LEADERBOARD ===== */
+.leader-row {
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.leader-row.highlight {
+  font-weight: 600;
+  color: #6d5dfc;
+}
+
